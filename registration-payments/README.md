@@ -26,6 +26,6 @@ During a security review, an agent found a potential race condition in the payme
 
 ## Stack
 
-Next.js · TypeScript · Supabase · PostgreSQL · Vercel · Vitest · Playwright
+Next.js · TypeScript · PostgreSQL · Vitest · Playwright
 
 *Source code is private client work.*

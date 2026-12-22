@@ -10,7 +10,7 @@ For a community association. People sign up for its programs and pay online, and
 - Every payment and status change is recorded in an audit log.
 - Automated tests check the database access rules for each type of user.
 
-Next.js, TypeScript, Supabase, PostgreSQL, Vercel, Vitest, Playwright
+Next.js, TypeScript, PostgreSQL, Vitest, Playwright
 
 ## Finance platform
 
@@ -19,4 +19,4 @@ For an education consultancy. Staff request cash advances, attach invoices as th
 - Invoices with a ZATCA QR code are decoded directly. For the rest, a vision model reads the image, and any field it isn't sure of is flagged for the accountant.
 - I chose the vision model by testing three models on real invoices, and ruled one out because it gave confident values for an invoice that couldn't be read.
 
-Next.js, TypeScript, Supabase, PostgreSQL, Vercel
+Next.js, TypeScript, PostgreSQL
